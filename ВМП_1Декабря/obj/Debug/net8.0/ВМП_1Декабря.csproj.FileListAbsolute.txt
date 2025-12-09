@@ -1,0 +1,14 @@
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\bin\Debug\net8.0\ВМП_1Декабря.exe
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\bin\Debug\net8.0\ВМП_1Декабря.deps.json
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\bin\Debug\net8.0\ВМП_1Декабря.runtimeconfig.json
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\bin\Debug\net8.0\ВМП_1Декабря.dll
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\bin\Debug\net8.0\ВМП_1Декабря.pdb
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\ВМП_1Декабря.GeneratedMSBuildEditorConfig.editorconfig
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\ВМП_1Декабря.AssemblyInfoInputs.cache
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\ВМП_1Декабря.AssemblyInfo.cs
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\ВМП_1Декабря.csproj.CoreCompileInputs.cache
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\ВМП_1Декабря.dll
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\refint\ВМП_1Декабря.dll
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\ВМП_1Декабря.pdb
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\ВМП_1Декабря.genruntimeconfig.cache
+D:\Лабы\ВМП_1Декабря\ВМП_1Декабря\obj\Debug\net8.0\ref\ВМП_1Декабря.dll

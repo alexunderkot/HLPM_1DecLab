@@ -1,0 +1,91 @@
+{
+  "pizzeriaSettings": {
+    "warehouseCapacity": 10,
+    "maxOrderTimeMinutes": 30,
+    "workShiftDurationMinutes": 480
+  },
+  "bakers": [
+    {
+      "id": 1,
+      "name": "Иван Петров",
+      "experienceYears": 3,
+      "efficiency": 1.2,
+      "working": false
+    }
+  ],
+  "couriers": [
+    {
+      "id": 1,
+      "name": "Дмитрий Новиков",
+      "vehicleType": "car",
+      "trunkCapacity": 5,
+      "deliveryTimeMinutes": {
+        "min": 15,
+        "coef": 5
+      },
+      "working": false,
+      "orderCount": 0
+    },
+    {
+      "id": 2,
+      "name": "Ольга Васнецова",
+      "vehicleType": "bicycle",
+      "trunkCapacity": 2,
+      "deliveryTimeMinutes": {
+        "min": 10,
+        "coef": 10
+      },
+      "working": false,
+      "orderCount": 0
+    },
+    {
+      "id": 3,
+      "name": "Илья Якимов",
+      "vehicleType": "scooter",
+      "trunkCapacity": 3,
+      "deliveryTimeMinutes": {
+        "min": 12,
+        "coef": 4
+      },
+      "working": false,
+      "orderCount": 0
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "Клиент 1",
+      "pizzaType": "Маргарита",
+      "cookingTime": 15,
+      "orderTime": "2025-01-15T10:00:00"
+    },
+    {
+      "id": 2,
+      "customerName": "Клиент 2",
+      "pizzaType": "Пепперони",
+      "cookingTime": 20,
+      "orderTime": "2025-01-15T10:05:00"
+    },
+    {
+      "id": 3,
+      "customerName": "Клиент 3",
+      "pizzaType": "Гавайская",
+      "cookingTime": 18,
+      "orderTime": "2025-01-15T10:10:00"
+    },
+    {
+      "id": 4,
+      "customerName": "Клиент 4",
+      "pizzaType": "Маргарита",
+      "cookingTime": 15,
+      "orderTime": "2025-01-15T10:15:00"
+    },
+    {
+      "id": 5,
+      "customerName": "Клиент 5",
+      "pizzaType": "Пепперони",
+      "cookingTime": 20,
+      "orderTime": "2025-01-15T10:20:00"
+    }
+  ]
+}

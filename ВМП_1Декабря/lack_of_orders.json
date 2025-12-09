@@ -1,0 +1,77 @@
+{
+  "pizzeriaSettings": {
+    "warehouseCapacity": 10,
+    "maxOrderTimeMinutes": 30,
+    "workShiftDurationMinutes": 480
+  },
+  "bakers": [
+    {
+      "id": 1,
+      "name": "Иван Петров",
+      "experienceYears": 3,
+      "efficiency": 1.2,
+      "working": false
+    },
+    {
+      "id": 2,
+      "name": "Мария Сидорова",
+      "experienceYears": 1,
+      "efficiency": 0.8,
+      "working": false
+    },
+    {
+      "id": 3,
+      "name": "Алексей Чёкотов",
+      "experienceYears": 5,
+      "efficiency": 1.5,
+      "working": false
+    }
+  ],
+  "couriers": [
+    {
+      "id": 1,
+      "name": "Дмитрий Новиков",
+      "vehicleType": "car",
+      "trunkCapacity": 5,
+      "deliveryTimeMinutes": {
+        "min": 10,
+        "coef": 3
+      },
+      "working": false,
+      "orderCount": 0
+    },
+    {
+      "id": 2,
+      "name": "Ольга Васнецова",
+      "vehicleType": "bicycle",
+      "trunkCapacity": 2,
+      "deliveryTimeMinutes": {
+        "min": 8,
+        "coef": 2
+      },
+      "working": false,
+      "orderCount": 0
+    },
+    {
+      "id": 3,
+      "name": "Илья Якимов",
+      "vehicleType": "scooter",
+      "trunkCapacity": 3,
+      "deliveryTimeMinutes": {
+        "min": 9,
+        "coef": 2
+      },
+      "working": false,
+      "orderCount": 0
+    }
+  ],
+  "orders": [
+    {
+      "id": 1,
+      "customerName": "Единственный клиент",
+      "pizzaType": "Маргарита",
+      "cookingTime": 10,
+      "orderTime": "2025-01-15T10:00:00"
+    }
+  ]
+}

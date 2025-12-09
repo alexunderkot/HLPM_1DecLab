@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "ВМП_1Декабря/1.0.0": {
+        "runtime": {
+          "ВМП_1Декабря.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ВМП_1Декабря/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
